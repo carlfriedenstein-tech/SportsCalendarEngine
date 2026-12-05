@@ -150,15 +150,6 @@ DESCRIPTION:MotoGP\n\nSession: Day 2 Session 2\nCountry: BURIRAM TEST
 LOCATION:BURIRAM TEST
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - Daytona
-DTSTART;VALUE=DATE:20260305
-DTEND;VALUE=DATE:20260308
-UID:b821ef1e99f63d2e1b8053aa18bbef5a
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/daytona-200/
-LOCATION:Daytona International Speedway\, FL
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏍️ WSBK - Portimão - Superpole
 DTSTART:20260328T101500Z
 DTEND:20260328T111500Z
@@ -191,15 +182,6 @@ DTEND:20260329T143000Z
 UID:ac50a18810ba24c49b01370e94e2b0da
 DESCRIPTION:WorldSBK\n\nSession: Race 2\nCircuit: Portimão\nCountry: POR
 LOCATION:Portimão
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - Road Atlanta
-DTSTART;VALUE=DATE:20260417
-DTEND;VALUE=DATE:20260420
-UID:5212a3f0ba3631ec1cd5b70a58e2cf39
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/atlanta
-LOCATION:Michelin Raceway Road Atlanta\, GA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏍️ WSBK - Assen - Superpole
@@ -295,15 +277,6 @@ DESCRIPTION:MotoGP\n\nSession: Grand Prix\nCountry: FRANCE\nLaps: 27
 LOCATION:MICHELIN® GRAND PRIX OF FRANCE
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - Barber
-DTSTART;VALUE=DATE:20260515
-DTEND;VALUE=DATE:20260518
-UID:964f9804ce0583848c1e17da299f38a5
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/alabama
-LOCATION:Barber Motorsports Park\, AL
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏍️ WSBK - Most - Superpole
 DTSTART:20260516T091500Z
 DTEND:20260516T101500Z
@@ -351,15 +324,6 @@ DTEND;TZID="UTC+02:00":20260518T180000
 UID:fa4836a3ee62881be93409e619cb1cc2
 DESCRIPTION:MotoGP\n\nSession: Session 2\nCountry: BARCELONA TEST
 LOCATION:BARCELONA TEST
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - Road America
-DTSTART;VALUE=DATE:20260529
-DTEND;VALUE=DATE:20260601
-UID:10bc66b7b06084aeb2a65675427a55e9
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/road-america
-LOCATION:Road America\, WI
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏍️ WSBK - Aragon - Superpole
@@ -911,15 +875,6 @@ DESCRIPTION:First Stage - Group F
 LOCATION:Dallas Stadium\, Dallas
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - Ridge
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260629
-UID:305e812607fc9c4612cec03d6b7033f3
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/ridge
-LOCATION:Ridge Motorsports Park\, WA
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Paraguay vs Australia
 DTSTART:20260626T020000Z
 DTEND:20260626T040000Z
@@ -1241,15 +1196,6 @@ DESCRIPTION:Quarter-final
 LOCATION:Boston Stadium\, Boston
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - Laguna Seca
-DTSTART;VALUE=DATE:20260710
-DTEND;VALUE=DATE:20260713
-UID:53fb7ae236e2d478d23eb1a35ad44691
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/laguna-seca
-LOCATION:WeatherTech Raceway Laguna Seca\, CA
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:⚽ Spain vs Belgium
 DTSTART:20260710T190000Z
 DTEND:20260710T210000Z
@@ -1413,15 +1359,6 @@ DESCRIPTION:Snooker Match\n\nShaun Murphy vs Player 376\n\nTournament: Sha
 LOCATION:Shanghai\, China
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - Mid-Ohio
-DTSTART;VALUE=DATE:20260731
-DTEND;VALUE=DATE:20260803
-UID:ea6bf38f67708cc18b38f720c77c09fc
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/mid-ohio
-LOCATION:Mid-Ohio Sports Car Course\, OH
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎱 Snooker - China Open
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260817
@@ -1474,15 +1411,6 @@ UID:c8730d077ee2629f71ca8ccd2615ca9c
 DESCRIPTION:Snooker Match\n\nNeil Robertson vs Bingyu Chang\n\nTournament:
   China Open\nRound: 7\nMatch Number: 1\n\nData Source:\nSnooker.org
 LOCATION:Taiyuan\, China
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - VIR
-DTSTART;VALUE=DATE:20260814
-DTEND;VALUE=DATE:20260817
-UID:51fb1e10d1f5de1041e128768408660b
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/virginia
-LOCATION:Virginia Int'l Raceway\, VA
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏉 Springboks vs New Zealand\nCastle Double Malt Rugby's Greates
@@ -1638,15 +1566,6 @@ DESCRIPTION:Snooker Match\n\nShaun Murphy vs Player 376\n\nTournament: Eng
 LOCATION:Brentwood Leisure Centre\, Brentwood\, England
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - COTA
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20260914
-UID:8c88856776157e1721e8cd36cc972b1f
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/cota/
-LOCATION:Circuit of The Americas\, TX
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🏉 Springboks vs New Zealand\nCastle Double Malt Rugby's Greates
  t Rivalry
 DTSTART:20260912T210000Z
@@ -1656,15 +1575,6 @@ DESCRIPTION:Springboks\n\nCompetition: Castle Double Malt Rugby's Greatest
   Rivalry\nRound: 4th Test\nOpponent: New Zealand\nVenue: M&T Bank Stadium\
  , Baltimore
 LOCATION:M&T Bank Stadium\, Baltimore
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🏍️ MotoAmerica - New Jersey
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260928
-UID:774e9b95bc78eb4836a12aca638af080
-DESCRIPTION:MotoAmerica Race Weekend\n\nOfficial Event Page:\nhttps://moto
- america.com/new-jersey
-LOCATION:New Jersey Motorsports Park\, NJ
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🏍️ WSBK - Cremona - Superpole
