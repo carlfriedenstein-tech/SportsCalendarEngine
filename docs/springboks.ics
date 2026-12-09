@@ -134,4 +134,50 @@ DESCRIPTION:Springboks\n\nCompetition: Nations Championship\nRound: Final\
  nOpponent: France\nVenue: Allianz Stadium\, London
 LOCATION:Allianz Stadium\, London
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏉 New Zealand vs Springboks\nCastle Lager Rugby Championship
+DTSTART:20270710T100000Z
+DTEND:20270710T130000Z
+UID:e9cfe7c0f6ebb361fa8ecf42731e6c32
+DESCRIPTION:Springboks\n\nCompetition: Castle Lager Rugby Championship\nRo
+ und: Round 1\nOpponent: New Zealand\nVenue: Eden Park\, Auckland
+LOCATION:Eden Park\, Auckland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏉 New Zealand vs Springboks\nCastle Lager Rugby Championship
+DTSTART:20270717T100000Z
+DTEND:20270717T130000Z
+UID:47ae82dfc82b0875b67430604afde91c
+DESCRIPTION:Springboks\n\nCompetition: Castle Lager Rugby Championship\nRo
+ und: Round 2\nOpponent: New Zealand\nVenue: One New Zealand Stadium\, Chri
+ stchurch
+LOCATION:One New Zealand Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏉 Italy vs Springboks\nRugby World Cup
+DTSTART:20271003T034500Z
+DTEND:20271003T064500Z
+UID:ebb1bb7af4e77fb8f4430b3c9ef5255f
+DESCRIPTION:Springboks\n\nCompetition: Rugby World Cup\nRound: Pool Match 
+ 1\nOpponent: Italy\nVenue: Adelaide Oval\, Adelaide
+LOCATION:Adelaide Oval\, Adelaide
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏉 Georgia vs Springboks\nRugby World Cup
+DTSTART:20271010T064500Z
+DTEND:20271010T094500Z
+UID:d082eab28f63541e9ea209ee170051ae
+DESCRIPTION:Springboks\n\nCompetition: Rugby World Cup\nRound: Pool Match 
+ 2\nOpponent: Georgia\nVenue: Suncorp Stadium\, Brisbane
+LOCATION:Suncorp Stadium\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🏉 Romania vs Springboks\nRugby World Cup
+DTSTART:20271017T111500Z
+DTEND:20271017T141500Z
+UID:0821018afd48bce9f72bafc22ac6cce5
+DESCRIPTION:Springboks\n\nCompetition: Rugby World Cup\nRound: Pool Match 
+ 3\nOpponent: Romania\nVenue: Optus Stadium\, Perth
+LOCATION:Optus Stadium\, Perth
+END:VEVENT
 END:VCALENDAR
