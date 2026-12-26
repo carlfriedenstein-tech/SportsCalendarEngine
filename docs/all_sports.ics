@@ -1816,42 +1816,6 @@ DESCRIPTION:Snooker Tournament\n\nTournament: Masters\nType: Invitational\
 LOCATION:Alexandra Palace\, London\, England
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎱 Judd Trump vs Mark J Williams
-DTSTART:20270111T130000Z
-DTEND:20270111T160000Z
-UID:71d8bffc466af3c8d8597bd800a96673
-DESCRIPTION:Snooker Match\n\nJudd Trump vs Mark J Williams\n\nTournament: 
- Masters\nRound: 7\nMatch Number: 4\n\nData Source:\nSnooker.org
-LOCATION:Alexandra Palace\, London\, England
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎱 Neil Robertson vs Chris Wakelin
-DTSTART:20270112T190000Z
-DTEND:20270112T220000Z
-UID:d1b7757dc09608cac122b721022cd5ea
-DESCRIPTION:Snooker Match\n\nNeil Robertson vs Chris Wakelin\n\nTournament
- : Masters\nRound: 7\nMatch Number: 3\n\nData Source:\nSnooker.org
-LOCATION:Alexandra Palace\, London\, England
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎱 Shaun Murphy vs Mark Allen
-DTSTART:20270113T130000Z
-DTEND:20270113T160000Z
-UID:1e213d5a5ce9af530994bcfca973ebba
-DESCRIPTION:Snooker Match\n\nShaun Murphy vs Mark Allen\n\nTournament: Mas
- ters\nRound: 7\nMatch Number: 2\n\nData Source:\nSnooker.org
-LOCATION:Alexandra Palace\, London\, England
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎱 Kyren Wilson vs Ronnie O'Sullivan
-DTSTART:20270113T190000Z
-DTEND:20270113T220000Z
-UID:37eb3fe951a35223a0f0462035dbdf36
-DESCRIPTION:Snooker Match\n\nKyren Wilson vs Ronnie O'Sullivan\n\nTourname
- nt: Masters\nRound: 7\nMatch Number: 1\n\nData Source:\nSnooker.org
-LOCATION:Alexandra Palace\, London\, England
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:🎱 Snooker - German Masters
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270201
